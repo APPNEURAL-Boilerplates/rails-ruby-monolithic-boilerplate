@@ -1,0 +1,11 @@
+.git
+.bundle
+.env
+.env.*
+log/*
+tmp/*
+storage/*.sqlite3
+coverage
+vendor/bundle
+node_modules
+.DS_Store
