@@ -11,7 +11,7 @@ class ApiContractTest < ActionDispatch::IntegrationTest
     assert_response :success
     body = JSON.parse(response.body)
     assert_equal true, body["ok"]
-    assert_equal "rails-monolithic-boilerplate", body.dig("data", "name")
+    assert_equal "rails-ruby-monolithic-boilerplate", body.dig("data", "name")
   end
 
   test "health returns healthy" do

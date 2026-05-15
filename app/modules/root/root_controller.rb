@@ -3,7 +3,7 @@ module Root
     def index
       render_success(
         {
-          name: "rails-monolithic-boilerplate",
+          name: "rails-ruby-monolithic-boilerplate",
           framework: "Ruby on Rails",
           architecture: "modular-monolith",
           environment: Rails.env,
